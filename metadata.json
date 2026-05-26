@@ -1,0 +1,8 @@
+{
+  "name": "Listă Cumpărături",
+  "description": "O aplicație de listă de cumpărături partajată pentru familie cu sincronizare în timp real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
